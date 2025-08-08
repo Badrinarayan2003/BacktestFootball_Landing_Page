@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BacktestFootball.com - Analyze. Learn. Win. The definitive platform for validating your betting strategies.
+    </title>
+    <meta name="description"
+        content="The only platform that natively integrates game pressure graphs with per-minute betting prices and volumes. Stop relying on intuition. Start winning with data.">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-chart-line me-2"></i>BacktestFootball
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#community">Community</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <a href="#pricing" class="btn btn-primary btn-sm px-4">Start Free Trial</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4 text-white">
+                            Analyze. Learn. Win.
+                            <span class="text-primary d-block">The definitive platform for validating your betting
+                                strategies.</span>
+                        </h1>
+                        <p class="lead mb-4 text-light">
+                            Stop relying on intuition. We're the only platform that natively integrates game pressure
+                            graphs with per-minute betting prices and volumes.
+                        </p>
+                        <div class="hero-features mb-5">
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check-circle text-success me-3"></i>
+                                <span class="text-light">Real-time game pressure metrics</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check-circle text-success me-3"></i>
+                                <span class="text-light">Historical betting odds & volume</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-check-circle text-success me-3"></i>
+                                <span class="text-light">Strategy validation laboratory</span>
+                            </div>
+                        </div>
+                        <div class="hero-cta">
+                            <a href="#pricing" class="btn btn-primary btn-lg px-5 py-3 me-3 mb-3 cta-button">
+                                <i class="fas fa-rocket me-2"></i>Start Your 7-Day Free Trial Today!
+                            </a>
+                            <div class="text-light mt-2">
+                                <small><i class="fas fa-credit-card me-1"></i> No credit card required</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="chart-preview bg-dark rounded-4 p-4 shadow-lg">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h6 class="text-white mb-0">Live Analysis Dashboard</h6>
+                                <span class="badge bg-success">LIVE</span>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="heroChart" width="400" height="200"></canvas>
+                            </div>
+                            <div class="chart-legend d-flex justify-content-center mt-3">
+                                <div class="me-4">
+                                    <span class="legend-dot bg-primary"></span>
+                                    <small class="text-light">Game Pressure</small>
+                                </div>
+                                <div>
+                                    <span class="legend-dot bg-success"></span>
+                                    <small class="text-light">Betting Price</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center mb-5">
+                        <h2 class="h1 fw-bold text-white mb-4">More than data, it's your strategy lab</h2>
+                        <p class="lead text-light">
+                            At backtestfootball.com, we're changing the way you analyze sports betting. We don't just
+                            provide data; we give you the context and tools to build a winning strategy.
+                        </p>
+                    </div>
+                    <div class="value-grid">
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="value-card h-100">
+                                    <div class="value-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Understand the "Why"</h5>
+                                    <p class="text-custom">See how game pressure directly influences betting odds
+                                        movements in real-time.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="value-card h-100">
+                                    <div class="value-icon">
+                                        <i class="fas fa-flask"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Strategy Laboratory</h5>
+                                    <p class="text-custom">Test and validate your betting strategies against
+                                        comprehensive historical data.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="value-card h-100">
+                                    <div class="value-icon">
+                                        <i class="fa-solid fa-timeline"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Precision Timing</h5>
+                                    <p class="text-custom">Fine-tune your entry and exit points with per-minute price
+                                        and
+                                        volume data.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 fw-bold text-white mb-4">Powerful Features Built for Winners</h2>
+                <p class="lead text-light">Everything you need to analyze, learn, and dominate the betting market.</p>
+            </div>
+
+            <div class="row g-5">
+                <!-- Integrated Analysis -->
+                <div class="col-lg-6">
+                    <div class="feature-card h-100">
+                        <div class="feature-header">
+                            <div class="feature-icon bg-primary">
+                                <i class="fas fa-chart-area"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-2">Integrated Analysis</h4>
+                                <p class="text-custom mb-0">The only platform combining game pressure with betting data
+                                </p>
+                            </div>
+                        </div>
+                        <div class="feature-visual mt-4">
+                            <div class="integrated-chart bg-dark rounded p-3">
+                                <canvas id="integratedChart" width="300" height="150"></canvas>
+                            </div>
+                        </div>
+                        <div class="feature-details mt-4">
+                            <ul class="list-unstyled">
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Real-time pressure overlays</span>
+                                </li>
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Historical correlation analysis</span>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Pattern recognition tools</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Study Tools -->
+                <div class="col-lg-6">
+                    <div class="feature-card h-100">
+                        <div class="feature-header">
+                            <div class="feature-icon bg-success">
+                                <i class="fas fa-tags"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-2">Smart Study Tools</h4>
+                                <p class="text-custom mb-0">Organize and track your strategic insights</p>
+                            </div>
+                        </div>
+                        <div class="feature-visual mt-4">
+                            <div class="study-tools-demo">
+                                <div class="tag-system mb-3">
+                                    <span class="badge bg-primary me-2">Late-game comeback</span>
+                                    <span class="badge bg-warning me-2">1-0 lead pressure</span>
+                                    <span class="badge bg-info">High volume</span>
+                                </div>
+                                <div class="notes-demo bg-dark rounded p-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="fas fa-sticky-note text-warning me-2 mt-1"></i>
+                                        <div>
+                                            <small class="text-light">Personal Note</small>
+                                            <p class="text-custom small mb-0">Sharp money entered at 67th minute when
+                                                pressure peaked...</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-details mt-4">
+                            <ul class="list-unstyled">
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Custom tagging system</span>
+                                </li>
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Timeline-based notes</span>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Strategy categorization</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Future Testing -->
+                <div class="col-lg-6">
+                    <div class="feature-card h-100">
+                        <div class="feature-header">
+                            <div class="feature-icon bg-warning">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-2">Live "Future Testing"</h4>
+                                <p class="text-custom mb-0">Practice your strategy in real-time without risk</p>
+                            </div>
+                        </div>
+                        <div class="feature-visual mt-4">
+                            <div class="live-dashboard bg-dark rounded p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="text-light small">Live Match</span>
+                                    <span class="badge bg-danger">LIVE</span>
+                                </div>
+                                <div class="live-data">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <div class="text-primary h6 mb-0">2.35</div>
+                                            <small class="text-custom">Current Odds</small>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="text-success h6 mb-0">78%</div>
+                                            <small class="text-custom">Pressure</small>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="text-warning h6 mb-0">$124K</div>
+                                            <small class="text-custom">Volume</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-details mt-4">
+                            <ul class="list-unstyled">
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Real-time practice mode</span>
+                                </li>
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Risk-free strategy testing</span>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Performance tracking</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discord Community -->
+                <div class="col-lg-6">
+                    <div class="feature-card h-100">
+                        <div class="feature-header">
+                            <div class="feature-icon bg-info">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-2">Exclusive Discord Community</h4>
+                                <p class="text-custom mb-0">Connect with serious bettors and share insights</p>
+                            </div>
+                        </div>
+                        <div class="feature-visual mt-4">
+                            <div class="discord-preview bg-dark rounded p-3">
+                                <div class="discord-channel mb-2">
+                                    <i class="fas fa-hashtag text-custom me-1"></i>
+                                    <span class="text-light small">strategy-discussion</span>
+                                </div>
+                                <div class="discord-message bg-secondary rounded p-2 mb-2">
+                                    <div class="d-flex align-items-center mb-1">
+                                        <div class="avatar bg-primary rounded-circle me-2"></div>
+                                        <span class="text-light small fw-bold">ProBettor87</span>
+                                    </div>
+                                    <p class="text-custom small mb-0">Just spotted a pattern in the pressure data...</p>
+                                </div>
+                                <div class="text-center">
+                                    <span class="badge bg-success">2,847 Active Members</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-details mt-4">
+                            <ul class="list-unstyled">
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Strategy discussions</span>
+                                </li>
+                                <li class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Exclusive updates & tips</span>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <i class="fas fa-check text-success me-2"></i>
+                                    <span>Community insights</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 fw-bold text-white mb-4">Start Your Journey Today</h2>
+                <p class="lead text-light">7-day free trial. No credit card required.</p>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <!-- Weekly Plan -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="pricing-card h-100">
+                        <div class="pricing-header">
+                            <h5 class="fw-bold mb-3">Weekly</h5>
+                            <div class="price">
+                                <span class="h2 fw-bold">$19</span>
+                                <span class="text-custom">/week</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Full platform access</li>
+                            <li><i class="fas fa-check text-success me-2"></i>All analysis tools</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Discord community</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Live testing mode</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary w-100 mt-auto">Choose Weekly</a>
+                    </div>
+                </div>
+
+                <!-- Monthly Plan -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="pricing-card h-100 popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h5 class="fw-bold mb-3">Monthly</h5>
+                            <div class="price">
+                                <span class="h2 fw-bold">$59</span>
+                                <span class="text-custom">/month</span>
+                            </div>
+                            <small class="text-success">Save $17 vs weekly</small>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Full platform access</li>
+                            <li><i class="fas fa-check text-success me-2"></i>All analysis tools</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Discord community</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Live testing mode</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Priority support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100 mt-auto">Choose Monthly</a>
+                    </div>
+                </div>
+
+                <!-- Yearly Plan -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="pricing-card h-100">
+                        <div class="pricing-header">
+                            <h5 class="fw-bold mb-3">Yearly</h5>
+                            <div class="price">
+                                <span class="h2 fw-bold">$590</span>
+                                <span class="text-custom">/year</span>
+                            </div>
+                            <small class="text-success fw-bold">Save 17%</small>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Full platform access</li>
+                            <li><i class="fas fa-check text-success me-2"></i>All analysis tools</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Discord community</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Live testing mode</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Priority support</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Exclusive features</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary w-100 mt-auto">Choose Yearly</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <div class="trial-cta">
+                    <a href="#" class="btn btn-primary btn-lg px-5 py-3 cta-button">
+                        <i class="fas fa-rocket me-2"></i>Start Your 7-Day Free Trial Today!
+                    </a>
+                    <div class="trial-features mt-4">
+                        <div class="row justify-content-center">
+                            <div class="col-auto">
+                                <i class="fas fa-credit-card text-success me-2"></i>
+                                <span class="text-light">No credit card required</span>
+                            </div>
+                            <div class="col-auto">
+                                <i class="fas fa-shield-alt text-success me-2"></i>
+                                <span class="text-light">Cancel anytime</span>
+                            </div>
+                            <div class="col-auto">
+                                <i class="fas fa-clock text-success me-2"></i>
+                                <span class="text-light">Instant access</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="h1 fw-bold text-white mb-4">Join the Winners</h2>
+                    <p class="lead text-light mb-4">
+                        Connect with serious sports bettors who are using data-driven strategies to consistently win.
+                        Share insights, discuss patterns, and get exclusive platform updates.
+                    </p>
+                    <div class="community-stats row">
+                        <div class="col-4 text-center">
+                            <div class="h3 fw-bold text-primary mb-1">2,847</div>
+                            <small class="text-light">Active Members</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="h3 fw-bold text-success mb-1">94%</div>
+                            <small class="text-light">Success Rate</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="h3 fw-bold text-warning mb-1">24/7</div>
+                            <small class="text-light">Active Chat</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-3">
+                    <div class="community-visual">
+                        <div class="discord-mockup bg-dark rounded-4 p-4 shadow-lg">
+                            <div class="discord-header d-flex align-items-center mb-3">
+                                <i class="fab fa-discord text-primary h4 mb-0 me-2"></i>
+                                <span class="text-white fw-bold">BacktestFootball Community</span>
+                            </div>
+                            <div class="discord-channels">
+                                <div class="channel-item d-flex align-items-center mb-2 p-2 rounded">
+                                    <i class="fas fa-hashtag text-custom me-2"></i>
+                                    <span class="text-light">strategy-sharing</span>
+                                    <span class="badge bg-primary ms-auto">47</span>
+                                </div>
+                                <div class="channel-item d-flex align-items-center mb-2 p-2 rounded">
+                                    <i class="fas fa-hashtag text-custom me-2"></i>
+                                    <span class="text-light">live-analysis</span>
+                                    <span class="badge bg-success ms-auto">23</span>
+                                </div>
+                                <div class="channel-item d-flex align-items-center p-2 rounded">
+                                    <i class="fas fa-hashtag text-custom me-2"></i>
+                                    <span class="text-light">platform-updates</span>
+                                    <span class="badge bg-warning ms-auto">5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <a href="#home" class="text-white text-decoration-none">
+                            <i class="fas fa-chart-line me-2"></i>
+                            <span class="h5 fw-bold mb-0">BacktestFootball</span>
+                        </a>
+                        <p class="text-custom mt-3">
+                            The definitive platform for validating your betting strategies with real-time data and
+                            historical analysis.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white fw-bold mb-3">Product</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#features" class="text-custom text-decoration-none">Features</a></li>
+                        <li><a href="#pricing" class="text-custom text-decoration-none">Pricing</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">API</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-custom text-decoration-none">About</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Blog</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-custom text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Community</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Status</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-custom text-decoration-none">Terms</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Privacy</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Security</a></li>
+                        <li><a href="#" class="text-custom text-decoration-none">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-custom mb-0">&copy; 2025 BacktestFootball. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-custom me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-custom me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-custom me-3"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="text-custom"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Chart.js for interactive charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom JS -->
+    <script src="./script.js"></script>
+</body>
+
+</html>
